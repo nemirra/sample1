@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Activiy 1</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+	<style type="text/css">
+		h1{
+			color: white;
+			background-color: black;
+			text-align: center;
+			font-family: Alice;
+		}
+		h2{
+			color: salmon;
+			background-color: black;
+			text-align: center;n
+			font-family: Tahoma;
+		}
+	</style>
+</head>
+<body>
+	<p><a href="#bottom">Bottom</a></p>
+	<h1 id="top">Welcome to my Page</h1>
+	<h2>Text Formatting</h2>
+	<p><strong>Lorem</strong>, ipsum dolor sit amet consectetur adipisicing elit. <u>Tempora maxime nisi nostrum</u>, accusantium laboriosam amet, nobis, <em>officia</em> sunt architecto mollitia error veniam, possimus placeat ducimus blanditiis minus <del>voluptate</del>.H<sub>2</sub>0 Soluta, porro X<sup>2</sup>.</p>
+	<!---- This part of the page is about HTML table--->
+	<h2>HTML Table</h2>
+	<table border="1" cellpadding="5" cellspacing="10">
+		<tr>
+			<th colspan="2">Table</th>
+		</tr>
+		<tr>
+			<td>Row 1 Cell 2</td>
+			<td>Row 1 Cell 2</td>
+		</tr>
+		<tr>
+			<td>Row 2 Cell 1</td>
+			<td>Row 2 Cell 2</td>
+		</tr>
+		<tr>
+			<td>Row 3 Cell 1</td>
+			<td>Row 3 Cell 2</td>
+		</tr>
+	</table>
+	<!---- This part of the page is about HTML List--->
+	<h2>HTML List</h2>
+	<p>Grocery List</p>
+	<ol type ="a">
+		<li>Apple</li>
+		<li>Banana</li>
+		<li>Chico</li>
+	</ol>
+	<ul type="circle">
+		<li>Shampoo</li>
+			<ol>
+				<li>Head and Shoulder</li>
+				<li>Dove</li>
+				<li>Johnsons</li>
+			</ol>
+		<li>Garlic</li>
+		<li>Shirt</li>
+	</ul>
+	<dl>
+		<dt>HTML</dt>
+			<dd>Hypertext Markup Language</dd>
+	</dl>
+	<!---- This part of the page is about HTML table--->
+	<h2>HTML Hyperlink</h2>
+	<p>To learn more about HTML, visit<a href="https://www.w3schools.com/html/default.asp" target="blank"> W3Schools.com</a></p>
+	<h2>Adding Media to your Page</h2>
+	
+	<img src="https://cdn.pixabay.com/photo/2024/01/22/15/40/cat-8525666_640.png" alt="pets" width="250"><br>
+	<video width="600" controls>
+		<source src="www.mp4" type="video/mp4">
+	</video>
+	<h2>Video from an online source</h2>
+	<iframe width="560" height="315" src="https://www.youtube.com/embed/cSKGa_7XJkg?si=hDNl7uGKHrk43Rbo" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+	<h2>HTML Forms</h2>
+	<form>
+		<h4>Sign Up/Login</h4>
+		Username: <input type="textbox"placeholder="Enter username"><br>
+		Password:&nbsp; <input type="password"><br>
+		Country: &nbsp;&nbsp;&nbsp;
+		<select name= "Country"> 
+			<option>Philippines</option>
+			<option>Japan</option>
+			<option>South Korea</option>
+		</select><br>
+		Birthdate:&nbsp;&nbsp;
+		<input type="date"><br>
+		Upload profile picture:<br>
+		<input type="file" name="prof"><br><br>
+		<input type="submit" value="REGISTER">
+		<input type="reset" value="CANCEL">
+
+	</form>
+	<footer>
+		<p><a href="#top">Top</a></p>
+		<small id="bottom">&copy;jfbsaints 2025</small><img src="pet.gif" width="50">
+	</footer>
+</body>
+</html>
